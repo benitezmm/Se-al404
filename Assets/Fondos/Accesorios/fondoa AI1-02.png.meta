@@ -1,0 +1,1175 @@
+fileFormatVersion: 2
+guid: 9fd15b8b344d046f69a8a4976e571dd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7517128900617405703
+    second: fondoa AI1-02_0
+  - first:
+      213: 2152256938359306750
+    second: fondoa AI1-02_1
+  - first:
+      213: -6776320970861029134
+    second: fondoa AI1-02_2
+  - first:
+      213: -5909099820764340888
+    second: fondoa AI1-02_3
+  - first:
+      213: 7881037413228087707
+    second: fondoa AI1-02_4
+  - first:
+      213: 4030072838766684449
+    second: fondoa AI1-02_5
+  - first:
+      213: 4433949816738492707
+    second: fondoa AI1-02_6
+  - first:
+      213: 1933283991552881966
+    second: fondoa AI1-02_7
+  - first:
+      213: -5507882974479292749
+    second: fondoa AI1-02_8
+  - first:
+      213: -4002163067604710910
+    second: fondoa AI1-02_9
+  - first:
+      213: 6626510579285938490
+    second: fondoa AI1-02_10
+  - first:
+      213: -7985867367349846141
+    second: fondoa AI1-02_11
+  - first:
+      213: -6254060000361227082
+    second: fondoa AI1-02_12
+  - first:
+      213: 5003674116693470537
+    second: fondoa AI1-02_13
+  - first:
+      213: -7390049625511366022
+    second: fondoa AI1-02_14
+  - first:
+      213: 1338284645220121550
+    second: fondoa AI1-02_15
+  - first:
+      213: -4411848003014593089
+    second: fondoa AI1-02_16
+  - first:
+      213: -7830814743532308397
+    second: fondoa AI1-02_17
+  - first:
+      213: -3254509116598578578
+    second: fondoa AI1-02_18
+  - first:
+      213: 8907740714101703918
+    second: fondoa AI1-02_19
+  - first:
+      213: -6159477646927372928
+    second: fondoa AI1-02_20
+  - first:
+      213: 7595668624073183838
+    second: fondoa AI1-02_21
+  - first:
+      213: 2469480357721761845
+    second: fondoa AI1-02_22
+  - first:
+      213: 3696315028241082304
+    second: fondoa AI1-02_23
+  - first:
+      213: -8123631858204122205
+    second: fondoa AI1-02_24
+  - first:
+      213: -2128142750206398047
+    second: fondoa AI1-02_25
+  - first:
+      213: 7630924320043497218
+    second: fondoa AI1-02_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fondoa AI1-02_0
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1502
+        width: 254
+        height: 525
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127, y: -235.09967}
+        - {x: 127, y: 239.72061}
+        - {x: 46.07935, y: 262.5}
+        - {x: -24.250727, y: 262.5}
+        - {x: -127, y: 227.99666}
+        - {x: -127, y: -129.58406}
+        - {x: -118.02416, y: -262.45557}
+        - {x: 100.78052, y: -262.45557}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fa70e3a71bcda790800000000000000
+      internalID: -7517128900617405703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_1
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1502
+        width: 254
+        height: 525
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 125.92411, y: -233.14568}
+        - {x: 127, y: -168.66391}
+        - {x: 127, y: 226.04266}
+        - {x: 39.965126, y: 262.5}
+        - {x: -14.736043, y: 262.5}
+        - {x: -126.091995, y: 210.41072}
+        - {x: -126.091995, y: 136.15898}
+        - {x: -106.55586, y: 102.9411}
+        - {x: -124.13838, y: -176.47989}
+        - {x: -118.27754, y: -262.45557}
+        - {x: 116.156044, y: -262.45557}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9b644484a5edd10800000000000000
+      internalID: 2152256938359306750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_2
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1502
+        width: 254
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127, y: 140.06697}
+        - {x: 125.67066, y: 215.5}
+        - {x: -114.62376, y: 215.5}
+        - {x: -126.345436, y: -82.688225}
+        - {x: -126.345436, y: -215.5}
+        - {x: 127, y: -215.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f85ccfbafba5f1a0800000000000000
+      internalID: -6776320970861029134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_3
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1502
+        width: 254
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127, y: 145.92896}
+        - {x: 125.41734, y: 215.5}
+        - {x: -118.78431, y: 215.5}
+        - {x: -126.59876, y: -55.332325}
+        - {x: -126.59876, y: -215.5}
+        - {x: 127, y: -215.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86d54015509aefda0800000000000000
+      internalID: -5909099820764340888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_4
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 1514
+        width: 255
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127.5, y: 256}
+        - {x: -127.5, y: 256}
+        - {x: -127.5, y: -255.34062}
+        - {x: 127.5, y: -255.34062}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99060595c11f5d60800000000000000
+      internalID: 7881037413228087707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_5
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 1502
+        width: 254
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127, y: 6}
+        - {x: -126.852264, y: 6}
+        - {x: -126.852264, y: -5.505504}
+        - {x: 127, y: -5.505504}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12963a505e1bde730800000000000000
+      internalID: 4030072838766684449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_6
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 1502
+        width: 255
+        height: 419
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127.5, y: 183.05481}
+        - {x: 83.90783, y: 209.5}
+        - {x: -82.14929, y: 209.5}
+        - {x: -127.0824, y: 136.15898}
+        - {x: -127.0824, y: -209.5}
+        - {x: 127.5, y: -209.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3213b92cddd888d30800000000000000
+      internalID: 4433949816738492707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_7
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 1502
+        width: 476
+        height: 518
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 61.210907, y: -250.73161}
+        - {x: 238, y: -8.436493}
+        - {x: 238, y: 140.06697}
+        - {x: 166.70602, y: 259}
+        - {x: -206.4341, y: 259}
+        - {x: -237.69191, y: 229.95065}
+        - {x: -237.69191, y: 130.29701}
+        - {x: -231.83107, y: 108.803085}
+        - {x: -87.263695, y: -258.54758}
+        - {x: 39.721165, y: -258.54758}
+      - - {x: -83.35647, y: 59.95326}
+        - {x: -93.124535, y: 69.72323}
+        - {x: -93.124535, y: 71.677216}
+        - {x: -102.8926, y: 83.40118}
+        - {x: -108.75344, y: 93.17114}
+        - {x: -106.79983, y: 95.12513}
+        - {x: -95.07815, y: 83.40118}
+        - {x: -93.124535, y: 83.40118}
+        - {x: -87.263695, y: 77.5392}
+        - {x: -79.44924, y: 75.585205}
+        - {x: -77.49563, y: 73.63121}
+        - {x: -73.5884, y: 73.63121}
+        - {x: -71.63479, y: 71.677216}
+        - {x: -66.750755, y: 72.65421}
+        - {x: -75.542015, y: 63.861244}
+        - {x: -77.49563, y: 63.861244}
+        - {x: -83.35647, y: 57.999268}
+      - - {x: -28.655298, y: -4.528507}
+        - {x: -28.655298, y: -2.5745146}
+        - {x: -32.562527, y: -0.62052155}
+        - {x: -38.423367, y: 3.2874644}
+        - {x: -38.423367, y: 5.2414575}
+        - {x: -48.19143, y: 15.011422}
+        - {x: -48.19143, y: 16.965414}
+        - {x: -61.866722, y: 30.643366}
+        - {x: -56.005882, y: 36.505344}
+        - {x: -56.005882, y: 38.45934}
+        - {x: -44.284206, y: 50.183296}
+        - {x: -44.284206, y: 52.137287}
+        - {x: -26.701685, y: 69.72323}
+        - {x: -26.701685, y: 71.677216}
+        - {x: -13.026393, y: 85.35517}
+        - {x: -11.07278, y: 85.35517}
+        - {x: -11.07278, y: 83.40118}
+        - {x: -3.2583272, y: 71.677216}
+        - {x: 0.64889914, y: 71.677216}
+        - {x: -1.3047141, y: 69.72323}
+        - {x: -1.3047141, y: 34.551353}
+        - {x: -3.2583272, y: 32.59736}
+        - {x: -3.2583272, y: 15.011422}
+        - {x: -5.2119403, y: 13.057429}
+        - {x: -5.2119403, y: 9.149444}
+        - {x: -13.026393, y: -2.5745146}
+        - {x: -16.93362, y: -2.5745146}
+        - {x: -18.887234, y: -4.528507}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e25757e1c8764da10800000000000000
+      internalID: 1933283991552881966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_8
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 1503
+        width: 60
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 30, y: 137.15887}
+        - {x: 17.03688, y: 175.5}
+        - {x: -6.4064775, y: 175.5}
+        - {x: -29.849836, y: 154.74481}
+        - {x: -29.849836, y: -175.48}
+        - {x: 30, y: -175.48}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b66db1ed911093b0800000000000000
+      internalID: -5507882974479292749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_9
+      rect:
+        serializedVersion: 2
+        x: 2836
+        y: 1496
+        width: 545
+        height: 633
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -76.5, y: -83.5}
+        - {x: -68.5, y: -140.5}
+        - {x: -131.53836, y: -316.3285}
+        - {x: 69.5, y: -316.5}
+        - {x: 76.5, y: 44.5}
+        - {x: 170.5, y: 23.5}
+        - {x: 272.5, y: 37.344234}
+        - {x: 272.5, y: 185.8477}
+        - {x: 161.50362, y: 316.5}
+        - {x: -141.30643, y: 316.5}
+        - {x: -231.17264, y: 306.99527}
+        - {x: -272.19852, y: 293.31732}
+        - {x: -272.19852, y: 127.22791}
+        - {x: -266.33768, y: 99.87201}
+        - {x: -229.5, y: 101.5}
+        - {x: -183.5, y: 90.5}
+        - {x: -135.5, y: 40.5}
+        - {x: -101.5, y: -26.5}
+      - - {x: -27.99686, y: 0.2183692}
+        - {x: -27.99686, y: 2.172362}
+        - {x: -39.71854, y: 11.942327}
+        - {x: -39.71854, y: 13.896319}
+        - {x: -49.486607, y: 25.620277}
+        - {x: -49.486607, y: 27.57427}
+        - {x: -57.30106, y: 35.390244}
+        - {x: -57.30106, y: 39.29823}
+        - {x: -51.44022, y: 45.160206}
+        - {x: -51.44022, y: 49.06819}
+        - {x: -49.486607, y: 49.06819}
+        - {x: -43.625767, y: 52.976177}
+        - {x: -39.71854, y: 60.792152}
+        - {x: -24.089634, y: 78.37809}
+        - {x: -24.089634, y: 80.33208}
+        - {x: -18.228794, y: 86.19406}
+        - {x: -12.367955, y: 90.10204}
+        - {x: -6.5071154, y: 84.24007}
+        - {x: -6.5071154, y: 78.37809}
+        - {x: -8.460729, y: 76.424095}
+        - {x: -8.460729, y: 49.06819}
+        - {x: -6.5071154, y: 45.160206}
+        - {x: -10.414342, y: 41.25222}
+        - {x: -10.414342, y: 19.758299}
+        - {x: -12.367955, y: 17.804306}
+        - {x: -12.367955, y: 9.988334}
+        - {x: -22.13602, y: 0.2183692}
+      - - {x: -90.51248, y: 80.33208}
+        - {x: -90.51248, y: 82.28607}
+        - {x: -84.65164, y: 84.24007}
+        - {x: -88.55887, y: 80.33208}
+      - - {x: 272.5, y: -204.9509}
+        - {x: 265.0451, y: -204.9509}
+        - {x: 155.5, y: -216.5}
+        - {x: 126.5, y: -253.5}
+        - {x: 128.29219, y: -302.65054}
+        - {x: 138.06026, y: -314.37448}
+        - {x: 164.5, y: -316.5}
+        - {x: 272.5, y: -316.3285}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20acb36f4e57578c0800000000000000
+      internalID: -4002163067604710910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_10
+      rect:
+        serializedVersion: 2
+        x: 2869
+        y: 1494
+        width: 77
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 38.5, y: -178.61803}
+        - {x: 38.5, y: -0.8046625}
+        - {x: 34.30723, y: 149.6528}
+        - {x: 14.7711, y: 185}
+        - {x: -36.022842, y: 185}
+        - {x: -37.976456, y: 167.23872}
+        - {x: -37.976456, y: -184.48}
+        - {x: 28.446392, y: -184.48}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a31d4ba534816fb50800000000000000
+      internalID: 6626510579285938490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_11
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 1469
+        width: 417
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 208.5, y: 62.125027}
+        - {x: 205.9922, y: 69}
+        - {x: -153.47263, y: 69}
+        - {x: -208.1738, y: 66.03301}
+        - {x: -208.1738, y: -68.7925}
+        - {x: 208.5, y: -68.7925}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f7ab9b0ff7c2190800000000000000
+      internalID: -7985867367349846141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_12
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1019
+        width: 217
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 108.5, y: -81.097984}
+        - {x: 108.5, y: -69.37402}
+        - {x: 103.91067, y: -65.46604}
+        - {x: 90.235374, y: 91}
+        - {x: -105.125946, y: 91}
+        - {x: -108.5, y: 20.509651}
+        - {x: -108.5, y: -86.95996}
+        - {x: -107.07956, y: -90.86795}
+        - {x: 90.235374, y: -90.86795}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc5d7aa09d1539a0800000000000000
+      internalID: -6254060000361227082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_13
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1200
+        width: 174
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 87, y: -45.67053}
+        - {x: 87, y: 44.213146}
+        - {x: 82.90801, y: 51}
+        - {x: -83.14911, y: 51}
+        - {x: -87, y: 50.075123}
+        - {x: -87, y: -51}
+        - {x: 86.81524, y: -51}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94da459391f907540800000000000000
+      internalID: 5003674116693470537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_14
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1020
+        width: 359
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 179.5, y: -117.22395}
+        - {x: 179.5, y: -66.420135}
+        - {x: 70.63402, y: 140}
+        - {x: -70.02614, y: 140}
+        - {x: -179.42847, y: -91.822044}
+        - {x: -179.42847, y: -121.13194}
+        - {x: -157.93874, y: -140}
+        - {x: 166.36107, y: -140}
+      - - {x: -13.371352, y: 107.48524}
+        - {x: -13.371352, y: 109.43923}
+        - {x: -17.278578, y: 111.39322}
+        - {x: -17.278578, y: 121.163185}
+        - {x: -19.232191, y: 123.11718}
+        - {x: 21.793686, y: 121.163185}
+        - {x: 19.840073, y: 115.30121}
+        - {x: 15.932846, y: 107.48524}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72f2ee0505417990800000000000000
+      internalID: -7390049625511366022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_15
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1046
+        width: 555
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 277.5, y: -61.91405}
+        - {x: 277.5, y: -15.01822}
+        - {x: 229.17467, y: 114.5}
+        - {x: -181.0841, y: 114.5}
+        - {x: -276.81116, y: 4.5217094}
+        - {x: -276.81116, y: -110.76388}
+        - {x: -235.78528, y: -114.5}
+        - {x: 262.38608, y: -114.5}
+      - - {x: -126.38294, y: 39.693584}
+        - {x: -126.38294, y: 43.60157}
+        - {x: -128.33655, y: 45.55556}
+        - {x: 149.07652, y: 43.60157}
+        - {x: 149.07652, y: 39.693584}
+      - - {x: 96.328964, y: -9.156241}
+        - {x: -22.84144, y: -7.202248}
+        - {x: -126.38294, y: -5.2482553}
+        - {x: 149.07652, y: -5.2482553}
+        - {x: 149.07652, y: -11.110234}
+      - - {x: 149.07652, y: -65.82204}
+        - {x: 141.26207, y: -65.82204}
+        - {x: 143.21568, y: -63.868042}
+        - {x: 139.02115, y: -59.672695}
+        - {x: 149.07652, y: -59.960056}
+        - {x: 151.03014, y: -67.77603}
+      - - {x: 194.00963, y: -95.13193}
+        - {x: 180.33434, y: -93.17794}
+        - {x: 174.86421, y: -90.44236}
+        - {x: 178.38072, y: -89.26995}
+        - {x: 184.24156, y: -81.45398}
+        - {x: 184.24156, y: -69.73003}
+        - {x: 203.7777, y: -77.546}
+        - {x: 203.7777, y: -97.08592}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecb74b65bca829210800000000000000
+      internalID: 1338284645220121550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_16
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 962
+        width: 304
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 152, y: -188.90182}
+        - {x: 152, y: -18.90444}
+        - {x: 135.12889, y: 170.63287}
+        - {x: 121.4536, y: 200}
+        - {x: -144.2378, y: 200}
+        - {x: -152, y: -13.042461}
+        - {x: -152, y: -184.99384}
+        - {x: -132.51611, y: -200}
+        - {x: 146.85057, y: -200}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb57c41cd97f5c2c0800000000000000
+      internalID: -4411848003014593089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_17
+      rect:
+        serializedVersion: 2
+        x: 2478
+        y: 968
+        width: 485
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 224.50717, y: -190.71783}
+        - {x: 242.5, y: -145.776}
+        - {x: 242.5, y: -118.4201}
+        - {x: 226.46078, y: -100.83416}
+        - {x: 101.429535, y: 170.77086}
+        - {x: 89.707855, y: 193}
+        - {x: -97.83901, y: 193}
+        - {x: -242.40639, y: -42.21437}
+        - {x: -242.40639, y: -180.94788}
+        - {x: -195.51967, y: -192.67183}
+        - {x: 216.69272, y: -192.67183}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3587dddea7b535390800000000000000
+      internalID: -7830814743532308397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_18
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 709
+        width: 600
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 300, y: 49.5}
+        - {x: -300, y: 49.5}
+        - {x: -300, y: -49.149292}
+        - {x: 300, y: -49.149292}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e621fda9339a5d2d0800000000000000
+      internalID: -3254509116598578578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_19
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 187
+        width: 356
+        height: 602
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 178, y: 301}
+        - {x: -160.46863, y: 301}
+        - {x: -178, y: -71.90405}
+        - {x: -178, y: -298.56723}
+        - {x: -176.09753, y: -300.52124}
+        - {x: 178, y: -300.52124}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee40157fbf6ae9b70800000000000000
+      internalID: 8907740714101703918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_20
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 187
+        width: 357
+        height: 602
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 178.5, y: -292.70526}
+        - {x: 178.5, y: -195.00562}
+        - {x: 165.49742, y: 301}
+        - {x: -164.66322, y: 301}
+        - {x: -178.33852, y: -148.10979}
+        - {x: -178.33852, y: -300.52124}
+        - {x: 177.21909, y: -300.52124}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d5fe4e6b3258aa0800000000000000
+      internalID: -6159477646927372928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_21
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 187
+        width: 357
+        height: 602
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 178.5, y: -32.824196}
+        - {x: 165.21005, y: 301}
+        - {x: -178.5, y: 301}
+        - {x: -178.5, y: -300.52124}
+        - {x: 178.5, y: -300.52124}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e525679be5c396960800000000000000
+      internalID: 7595668624073183838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_22
+      rect:
+        serializedVersion: 2
+        x: 3195
+        y: 185
+        width: 307
+        height: 616
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 153.5, y: 308}
+        - {x: -153.49313, y: 308}
+        - {x: -153.49313, y: 251.43575}
+        - {x: -137.86423, y: 241.66577}
+        - {x: -153.49313, y: -217.52257}
+        - {x: -153.49313, y: -307.40625}
+        - {x: 153.5, y: -307.40625}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5386fcd2d4b554220800000000000000
+      internalID: 2469480357721761845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_23
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 259
+        width: 321
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 121.10524, y: -140.59155}
+        - {x: 115.2444, y: -128.86758}
+        - {x: 95.70827, y: -117.14363}
+        - {x: 27.331804, y: -115.18964}
+        - {x: 27.331804, y: -46.799885}
+        - {x: 35.14626, y: -56.56985}
+        - {x: 50.77516, y: -58.52384}
+        - {x: 160.5, y: 21.589869}
+        - {x: 160.5, y: 68.4857}
+        - {x: 138.68776, y: 145}
+        - {x: -160.21506, y: 145}
+        - {x: -160.21506, y: -144.49953}
+        - {x: 103.52272, y: -144.49953}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c76f3c2fe2fb4330800000000000000
+      internalID: 3696315028241082304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_24
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 258
+        width: 286
+        height: 291
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 122.10429, y: -125.95962}
+        - {x: 143, y: -16.53601}
+        - {x: 143, y: 81.163635}
+        - {x: 22.470009, y: 145.5}
+        - {x: -114.28291, y: 145.5}
+        - {x: -143, y: 133.92145}
+        - {x: -143, y: -145.49954}
+        - {x: 102.56815, y: -145.49954}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a362b5addf034f80800000000000000
+      internalID: -8123631858204122205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_25
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 256
+        width: 303
+        height: 295
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 151.5, y: 45.94576}
+        - {x: 90.080124, y: 137.78343}
+        - {x: 8.028368, y: 147.5}
+        - {x: -138.49261, y: 147.5}
+        - {x: -151.5, y: 83.071625}
+        - {x: -151.5, y: 20.54385}
+        - {x: -111.14204, y: -2.904066}
+        - {x: -151.5, y: -112.327675}
+        - {x: -151.5, y: -143.59155}
+        - {x: -146.30707, y: -147.49954}
+        - {x: 151.5, y: -147.49954}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a1ff9ea1715772e0800000000000000
+      internalID: -2128142750206398047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_26
+      rect:
+        serializedVersion: 2
+        x: 3196
+        y: 172
+        width: 305
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 152.5, y: 6.5}
+        - {x: -152.49297, y: 6.5}
+        - {x: -152.49297, y: -6.5}
+        - {x: 152.5, y: -6.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 207f41c1d3d76e960800000000000000
+      internalID: 7630924320043497218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02_27
+      rect:
+        serializedVersion: 2
+        x: 3578
+        y: 1449
+        width: 47
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 21.447058, y: -154.25119}
+        - {x: 23.5, y: -148.3892}
+        - {x: 23.5, y: -25.287655}
+        - {x: 19.493444, y: -19.425676}
+        - {x: -23.486046, y: -19.425676}
+        - {x: -23.486046, y: -156.20518}
+        - {x: -5.9035273, y: -156.20518}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b11b0b00411b49d9af7f1ea8bffd472
+      internalID: 718693052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3a4659e7c5d95491fac91e715f569ae6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fondoa AI1-02_0: -7517128900617405703
+      fondoa AI1-02_1: 2152256938359306750
+      fondoa AI1-02_10: 6626510579285938490
+      fondoa AI1-02_11: -7985867367349846141
+      fondoa AI1-02_12: -6254060000361227082
+      fondoa AI1-02_13: 5003674116693470537
+      fondoa AI1-02_14: -7390049625511366022
+      fondoa AI1-02_15: 1338284645220121550
+      fondoa AI1-02_16: -4411848003014593089
+      fondoa AI1-02_17: -7830814743532308397
+      fondoa AI1-02_18: -3254509116598578578
+      fondoa AI1-02_19: 8907740714101703918
+      fondoa AI1-02_2: -6776320970861029134
+      fondoa AI1-02_20: -6159477646927372928
+      fondoa AI1-02_21: 7595668624073183838
+      fondoa AI1-02_22: 2469480357721761845
+      fondoa AI1-02_23: 3696315028241082304
+      fondoa AI1-02_24: -8123631858204122205
+      fondoa AI1-02_25: -2128142750206398047
+      fondoa AI1-02_26: 7630924320043497218
+      fondoa AI1-02_27: 718693052
+      fondoa AI1-02_3: -5909099820764340888
+      fondoa AI1-02_4: 7881037413228087707
+      fondoa AI1-02_5: 4030072838766684449
+      fondoa AI1-02_6: 4433949816738492707
+      fondoa AI1-02_7: 1933283991552881966
+      fondoa AI1-02_8: -5507882974479292749
+      fondoa AI1-02_9: -4002163067604710910
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

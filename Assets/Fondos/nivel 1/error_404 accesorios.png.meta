@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 28e4adaf5b36a47438fcecd750cf7808
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8051894405622893845
+    second: error_404 accesorios_0
+  - first:
+      213: -2708464780467289632
+    second: error_404 accesorios_1
+  - first:
+      213: -6477010837966190802
+    second: error_404 accesorios_2
+  - first:
+      213: 2623841177949715828
+    second: error_404 accesorios_3
+  - first:
+      213: -1328142349550709048
+    second: error_404 accesorios_4
+  - first:
+      213: -7682458070958260414
+    second: error_404 accesorios_5
+  - first:
+      213: 3373759996444797368
+    second: error_404 accesorios_6
+  - first:
+      213: -6517727357403380658
+    second: error_404 accesorios_7
+  - first:
+      213: -3207302123827880311
+    second: error_404 accesorios_8
+  - first:
+      213: 5580518072327225887
+    second: error_404 accesorios_9
+  - first:
+      213: 4999534203735204036
+    second: error_404 accesorios_10
+  - first:
+      213: -6111462140979982308
+    second: error_404 accesorios_11
+  - first:
+      213: 7029565146947455093
+    second: error_404 accesorios_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: error_404 accesorios_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 429
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d8b181d431ebf60800000000000000
+      internalID: 8051894405622893845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 39
+        width: 348
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e14799d1a9996ad0800000000000000
+      internalID: -2708464780467289632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_2
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 212
+        width: 129
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e278ba4a5f80d16a0800000000000000
+      internalID: -6477010837966190802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_3
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 218
+        width: 381
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d3cbe46a1c96420800000000000000
+      internalID: 2623841177949715828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_4
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 176
+        width: 693
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c690e3e19d719de0800000000000000
+      internalID: -1328142349550709048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_5
+      rect:
+        serializedVersion: 2
+        x: 2372
+        y: 160
+        width: 160
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f33be761d626590800000000000000
+      internalID: -7682458070958260414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 60
+        width: 85
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9e38187d002de20800000000000000
+      internalID: 3373759996444797368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_7
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 46
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44402730816c85a0800000000000000
+      internalID: -6517727357403380658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_8
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 45
+        width: 93
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e12ed16bf5d73d0800000000000000
+      internalID: -3207302123827880311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_9
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 0
+        width: 84
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1246b3be9bf17d40800000000000000
+      internalID: 5580518072327225887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_10
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 27
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c06d00aed9e16540800000000000000
+      internalID: 4999534203735204036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_11
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 14
+        width: 82
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d3ac0099bf2ba0800000000000000
+      internalID: -6111462140979982308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: error_404 accesorios_12
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 34
+        width: 89
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5780545c1480e8160800000000000000
+      internalID: 7029565146947455093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      error_404 accesorios_0: 8051894405622893845
+      error_404 accesorios_1: -2708464780467289632
+      error_404 accesorios_10: 4999534203735204036
+      error_404 accesorios_11: -6111462140979982308
+      error_404 accesorios_12: 7029565146947455093
+      error_404 accesorios_2: -6477010837966190802
+      error_404 accesorios_3: 2623841177949715828
+      error_404 accesorios_4: -1328142349550709048
+      error_404 accesorios_5: -7682458070958260414
+      error_404 accesorios_6: 3373759996444797368
+      error_404 accesorios_7: -6517727357403380658
+      error_404 accesorios_8: -3207302123827880311
+      error_404 accesorios_9: 5580518072327225887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

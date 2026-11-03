@@ -1,0 +1,617 @@
+fileFormatVersion: 2
+guid: 97123f64f24624e80ba42703b91faaf9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8686617971870752161
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_0"
+  - first:
+      213: 7151653909732719289
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_1"
+  - first:
+      213: 8283658168468378191
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_2"
+  - first:
+      213: -5962668220195629601
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_3"
+  - first:
+      213: 342697389928839432
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_4"
+  - first:
+      213: 6762149618620739014
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_5"
+  - first:
+      213: 2071518172036983236
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_6"
+  - first:
+      213: -139672025689512071
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_7"
+  - first:
+      213: 6308077607267627691
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_8"
+  - first:
+      213: 6591096523669858973
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_9"
+  - first:
+      213: -5265971200081809196
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_10"
+  - first:
+      213: -8362212887037042262
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_11"
+  - first:
+      213: -1778478488680971404
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_12"
+  - first:
+      213: 7778480509295638605
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_13"
+  - first:
+      213: 858370942148145582
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_14"
+  - first:
+      213: 2725014780700846882
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_15"
+  - first:
+      213: 680675989550319940
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_16"
+  - first:
+      213: -3290793841711447359
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_17"
+  - first:
+      213: -5202748995376426995
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_18"
+  - first:
+      213: -9012638509812639894
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_19"
+  - first:
+      213: -7347723753209140281
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_20"
+  - first:
+      213: -4709930017006993818
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_21"
+  - first:
+      213: -1409013004358692244
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_22"
+  - first:
+      213: -6341289612433325330
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_23"
+  - first:
+      213: -9037955431580189861
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_24"
+  - first:
+      213: 671222879166090690
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_25"
+  - first:
+      213: -6565270371627415838
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_26"
+  - first:
+      213: -1643722713186401058
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_27"
+  - first:
+      213: -7103673839249785479
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_28"
+  - first:
+      213: 5430959920807638207
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_29"
+  - first:
+      213: -926560584283591395
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_30"
+  - first:
+      213: -6489946741980202726
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_31"
+  - first:
+      213: -6853889550421417636
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_32"
+  - first:
+      213: 9013847093015889669
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_33"
+  - first:
+      213: 1090271403662368126
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_34"
+  - first:
+      213: -3506047077892603470
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_35"
+  - first:
+      213: -7627191787135526807
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_36"
+  - first:
+      213: -6668604817379361900
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_37"
+  - first:
+      213: -4588064778018898542
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_38"
+  - first:
+      213: -5099816572772257569
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_39"
+  - first:
+      213: 7653630639666269435
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_40"
+  - first:
+      213: -5244316907550894440
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_41"
+  - first:
+      213: -2320721588904115699
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_42"
+  - first:
+      213: -823462715821850575
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_43"
+  - first:
+      213: -5727584525269156674
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_44"
+  - first:
+      213: -167030466480330592
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_45"
+  - first:
+      213: 655967414966286961
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_46"
+  - first:
+      213: 253572440554735481
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_47"
+  - first:
+      213: -6754233819104567091
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_48"
+  - first:
+      213: -6612636539500185031
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_49"
+  - first:
+      213: -6127724795225557709
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_50"
+  - first:
+      213: 7303036958612545345
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_51"
+  - first:
+      213: 2550538284995477532
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_52"
+  - first:
+      213: 4092754886364009459
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_53"
+  - first:
+      213: -2143184031886977459
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_54"
+  - first:
+      213: 603280058520960274
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_55"
+  - first:
+      213: 1396898090025065732
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_56"
+  - first:
+      213: -2107426569506768444
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_57"
+  - first:
+      213: 1812355389455278575
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_58"
+  - first:
+      213: -1866759478746830959
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_59"
+  - first:
+      213: 2684907634093217812
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_60"
+  - first:
+      213: -7355639587856139057
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_61"
+  - first:
+      213: -4630872489899361466
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_62"
+  - first:
+      213: -1031164424984598161
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_63"
+  - first:
+      213: -4758302492979750215
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_64"
+  - first:
+      213: -3880725773620852485
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_65"
+  - first:
+      213: 6264933478362568601
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_66"
+  - first:
+      213: 8333877917939553896
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_67"
+  - first:
+      213: -3334719718641505607
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_68"
+  - first:
+      213: -1732224704401942771
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_69"
+  - first:
+      213: -1431497026875344794
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_70"
+  - first:
+      213: 4216569789259093158
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_71"
+  - first:
+      213: 1175754924541834433
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_72"
+  - first:
+      213: 6519072415577867275
+    second: "Sprite de 12 tornillos verdes en rotacio\u0301n_73"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 201
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad51e095011d8870800000000000000
+      internalID: 8686617971870752161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_1"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 188
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 1, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9baf62ef657cf3360800000000000000
+      internalID: 7151653909732719289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_2"
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 181
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42125c273775f270800000000000000
+      internalID: 8283658168468378191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_3"
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 178
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd59ab568d8504da0800000000000000
+      internalID: -5962668220195629601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_4"
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 0
+        width: 171
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8097920e57181c400800000000000000
+      internalID: 342697389928839432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_5"
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 0
+        width: 169
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cdaeef204bf7dd50800000000000000
+      internalID: 6762149618620739014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_6"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 162
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9e7065dc28fbc10800000000000000
+      internalID: 2071518172036983236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_7"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 175
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977a7bb5809cf0ef0800000000000000
+      internalID: -139672025689512071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_8"
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 0
+        width: 180
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba278c4892bca8750800000000000000
+      internalID: 6308077607267627691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_9"
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 0
+        width: 183
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a67adfd57487b50800000000000000
+      internalID: 6591096523669858973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_10"
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 0
+        width: 185
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0bfa508138be6b0800000000000000
+      internalID: -5265971200081809196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de 12 tornillos verdes en rotacio\u0301n_11"
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 0
+        width: 202
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1a6f32fa373fb80800000000000000
+      internalID: -8362212887037042262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16ce76b7f122741fc9723da8491a54b2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":12.0,"y":1.0},"gridSpriteSize":{"x":181.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_0": 8686617971870752161
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_1": 7151653909732719289
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_10": -5265971200081809196
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_11": -8362212887037042262
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_2": 8283658168468378191
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_3": -5962668220195629601
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_4": 342697389928839432
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_5": 6762149618620739014
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_6": 2071518172036983236
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_7": -139672025689512071
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_8": 6308077607267627691
+      "Sprite de 12 tornillos verdes en rotacio\u0301n_9": 6591096523669858973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

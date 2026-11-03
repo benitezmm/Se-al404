@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 371cf76880667410abdedecdd70c3ed5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5229153448776104413
+    second: fondoa AI1-02 1_0
+  - first:
+      213: -3404298203598943362
+    second: fondoa AI1-02 1_1
+  - first:
+      213: -4692165223081287274
+    second: fondoa AI1-02 1_2
+  - first:
+      213: -4885287829397954175
+    second: fondoa AI1-02 1_3
+  - first:
+      213: -7271377274063820170
+    second: fondoa AI1-02 1_4
+  - first:
+      213: 4832702994599532639
+    second: fondoa AI1-02 1_5
+  - first:
+      213: -4558831152929732708
+    second: fondoa AI1-02 1_6
+  - first:
+      213: 4768853337357152137
+    second: fondoa AI1-02 1_7
+  - first:
+      213: -4750762474154140685
+    second: fondoa AI1-02 1_8
+  - first:
+      213: 4844115678586264217
+    second: fondoa AI1-02 1_9
+  - first:
+      213: 1143950277874543808
+    second: fondoa AI1-02 1_10
+  - first:
+      213: -7489553574047977932
+    second: fondoa AI1-02 1_11
+  - first:
+      213: -3558120225805140243
+    second: fondoa AI1-02 1_12
+  - first:
+      213: -5475068116258395735
+    second: fondoa AI1-02 1_13
+  - first:
+      213: -1172987429514885705
+    second: fondoa AI1-02 1_14
+  - first:
+      213: -5961974914380631606
+    second: fondoa AI1-02 1_15
+  - first:
+      213: -6670809449956383889
+    second: fondoa AI1-02 1_16
+  - first:
+      213: -1823947896420132969
+    second: fondoa AI1-02 1_17
+  - first:
+      213: -1326050872149015218
+    second: fondoa AI1-02 1_18
+  - first:
+      213: -5828122443318852172
+    second: fondoa AI1-02 1_19
+  - first:
+      213: -7357543802453016342
+    second: fondoa AI1-02 1_20
+  - first:
+      213: 3572977523915211835
+    second: fondoa AI1-02 1_21
+  - first:
+      213: 9127802007395791798
+    second: fondoa AI1-02 1_22
+  - first:
+      213: 9221146479807538162
+    second: fondoa AI1-02 1_23
+  - first:
+      213: -6853185263777140044
+    second: fondoa AI1-02 1_24
+  - first:
+      213: 8489161914084192727
+    second: fondoa AI1-02 1_25
+  - first:
+      213: -2967755751177919053
+    second: fondoa AI1-02 1_26
+  - first:
+      213: 6787016388924800626
+    second: fondoa AI1-02 1_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1521
+        width: 263
+        height: 543
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32601b1c4a05e67b0800000000000000
+      internalID: -5229153448776104413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_1
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1521
+        width: 262
+        height: 543
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b0cf012d081c0d0800000000000000
+      internalID: -3404298203598943362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_2
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1521
+        width: 263
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6916ccaf69412eeb0800000000000000
+      internalID: -4692165223081287274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_3
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1521
+        width: 263
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181223f3a98f33cb0800000000000000
+      internalID: -4885287829397954175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_4
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1533
+        width: 264
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ae39705e0e61b90800000000000000
+      internalID: -7271377274063820170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_5
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1521
+        width: 263
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f585212d4c5311340800000000000000
+      internalID: 4832702994599532639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_6
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1521
+        width: 265
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9783aa5837cbb0c0800000000000000
+      internalID: -4558831152929732708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_7
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 1521
+        width: 492
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98feb1708de5e2240800000000000000
+      internalID: 4768853337357152137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_8
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 1521
+        width: 61
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb59cb43b6e11eb0800000000000000
+      internalID: -4750762474154140685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_9
+      rect:
+        serializedVersion: 2
+        x: 2744
+        y: 1515
+        width: 564
+        height: 656
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ad8016b81c93340800000000000000
+      internalID: 4844115678586264217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_10
+      rect:
+        serializedVersion: 2
+        x: 2777
+        y: 1511
+        width: 79
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cceb6187b020ef00800000000000000
+      internalID: 1143950277874543808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_11
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 1486
+        width: 431
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eec9ca4b2cf0890800000000000000
+      internalID: -7489553574047977932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_12
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1020
+        width: 224
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee70c0a1840f9ec0800000000000000
+      internalID: -3558120225805140243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_13
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1022
+        width: 372
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9e9517e86a404b0800000000000000
+      internalID: -5475068116258395735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_14
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1048
+        width: 574
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b544c9c526b8bfe0800000000000000
+      internalID: -1172987429514885705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_15
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 962
+        width: 316
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac17d8c376fc24da0800000000000000
+      internalID: -5961974914380631606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_16
+      rect:
+        serializedVersion: 2
+        x: 2372
+        y: 969
+        width: 502
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63e70316268c63a0800000000000000
+      internalID: -6670809449956383889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_17
+      rect:
+        serializedVersion: 2
+        x: 3075
+        y: 1100
+        width: 710
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7979e094d0900b6e0800000000000000
+      internalID: -1823947896420132969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_18
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 700
+        width: 621
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45067be1cbe89de0800000000000000
+      internalID: -1326050872149015218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_19
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 159
+        width: 369
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b58f7a34895e1fa0800000000000000
+      internalID: -5828122443318852172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_20
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 159
+        width: 369
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae04963c4e0c4e990800000000000000
+      internalID: -7357543802453016342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_21
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 159
+        width: 369
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34cb67a024c59130800000000000000
+      internalID: 3572977523915211835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_22
+      rect:
+        serializedVersion: 2
+        x: 3114
+        y: 157
+        width: 319
+        height: 638
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b37ce680977cae70800000000000000
+      internalID: 9127802007395791798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_23
+      rect:
+        serializedVersion: 2
+        x: 3578
+        y: 85
+        width: 103
+        height: 860
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3a5ce1ed718ff70800000000000000
+      internalID: 9221146479807538162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_24
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 233
+        width: 332
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b23f94ff4894e0a0800000000000000
+      internalID: -6853185263777140044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_25
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 233
+        width: 296
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d173c988cf8fc570800000000000000
+      internalID: 8489161914084192727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_26
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 231
+        width: 314
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5eaee3ed960d6d0800000000000000
+      internalID: -2967755751177919053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondoa AI1-02 1_27
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 144
+        width: 316
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27efd925273503e50800000000000000
+      internalID: 6787016388924800626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fondoa AI1-02 1_0: -5229153448776104413
+      fondoa AI1-02 1_1: -3404298203598943362
+      fondoa AI1-02 1_10: 1143950277874543808
+      fondoa AI1-02 1_11: -7489553574047977932
+      fondoa AI1-02 1_12: -3558120225805140243
+      fondoa AI1-02 1_13: -5475068116258395735
+      fondoa AI1-02 1_14: -1172987429514885705
+      fondoa AI1-02 1_15: -5961974914380631606
+      fondoa AI1-02 1_16: -6670809449956383889
+      fondoa AI1-02 1_17: -1823947896420132969
+      fondoa AI1-02 1_18: -1326050872149015218
+      fondoa AI1-02 1_19: -5828122443318852172
+      fondoa AI1-02 1_2: -4692165223081287274
+      fondoa AI1-02 1_20: -7357543802453016342
+      fondoa AI1-02 1_21: 3572977523915211835
+      fondoa AI1-02 1_22: 9127802007395791798
+      fondoa AI1-02 1_23: 9221146479807538162
+      fondoa AI1-02 1_24: -6853185263777140044
+      fondoa AI1-02 1_25: 8489161914084192727
+      fondoa AI1-02 1_26: -2967755751177919053
+      fondoa AI1-02 1_27: 6787016388924800626
+      fondoa AI1-02 1_3: -4885287829397954175
+      fondoa AI1-02 1_4: -7271377274063820170
+      fondoa AI1-02 1_5: 4832702994599532639
+      fondoa AI1-02 1_6: -4558831152929732708
+      fondoa AI1-02 1_7: 4768853337357152137
+      fondoa AI1-02 1_8: -4750762474154140685
+      fondoa AI1-02 1_9: 4844115678586264217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
