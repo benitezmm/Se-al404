@@ -1912,6 +1912,7 @@ GameObject:
   - component: {fileID: 1344909091}
   - component: {fileID: 1344909092}
   - component: {fileID: 1344909093}
+  - component: {fileID: 1344909094}
   m_Layer: 0
   m_Name: Herny
   m_TagString: Player
@@ -2124,6 +2125,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RecolectorTornillos
   contadorTexto: {fileID: 1415760727}
+  totalTornillos: 2
+--- !u!114 &1344909094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344909086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527083dd1dc304080818487d736864a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CambioDeNivel
 --- !u!1 &1350690186
 GameObject:
   m_ObjectHideFlags: 0
@@ -2380,8 +2394,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 249.5, y: -50.072}
-  m_SizeDelta: {x: 25.6215, y: 37.434}
+  m_AnchoredPosition: {x: 262.9202, y: -50.072}
+  m_SizeDelta: {x: 55.4114, y: 37.434}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1415760727
 MonoBehaviour:
@@ -2430,8 +2444,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 35
-  m_fontSizeBase: 35
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -3831,7 +3845,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1855655953738063693, guid: 4ac3193387f024deea026baf7c71660c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.972
+      value: -3.59
       objectReference: {fileID: 0}
     - target: {fileID: 1855655953738063693, guid: 4ac3193387f024deea026baf7c71660c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3884,7 +3898,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6908876403455518624, guid: bdad26567fd02452ba5bdf560161a326, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.82
+      value: 3.74
       objectReference: {fileID: 0}
     - target: {fileID: 6908876403455518624, guid: bdad26567fd02452ba5bdf560161a326, type: 3}
       propertyPath: m_LocalPosition.y
