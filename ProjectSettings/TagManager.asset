@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Tornillo
   - EnemigoPua
+  - Escalera
   layers:
   - Default
   - TransparentFX
