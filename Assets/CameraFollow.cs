@@ -1,35 +1,39 @@
+
 using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
+    public Transform puntoA;
+    public Transform puntoB;
+    public Vector3 offset;
+    public Transform Player;
 
-
-public Transform puntoA;
-public Transform puntoB; 
-
-public Vector3 offset; 
-
-public Transform Player;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
-        
+        ActualizarCamara();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void LateUpdate()
     {
-    
-       Vector3 positionHenry=Player.position; 
+        if (Player == null) return;
 
-        if (
-            Player.position.x > puntoA.position.x && Player.position.x < puntoB.position.x 
-        )
+        ActualizarCamara();
+    }
 
-        transform.position= new Vector3(Player.position.x,Player.position.y + offset.y,offset.z);
-        else 
-        transform.position= new Vector3(transform.position.x,Player.position.y + offset.y,offset.z);
-        // Player.position + offset; 
+    private void ActualizarCamara()
+    {
+        float x = Player.position.x;
+
+        if (puntoA != null && puntoB != null)
+        {
+            x = Mathf.Clamp(x, puntoA.position.x, puntoB.position.x);
+        }
+
+        transform.position = new Vector3(
+            x + offset.x,
+            Player.position.y + offset.y,
+            offset.z
+        );
     }
 }
+
