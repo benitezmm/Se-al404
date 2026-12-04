@@ -8,11 +8,14 @@ public class RecolectorTornillos : MonoBehaviour
     public int totalTornillos = 2;
 
     private int tornillos = 0;
-    private CambioDeNivel cambioDeNivel;
+
+    public bool TodosLosTornillosRecolectados
+    {
+        get { return tornillos >= totalTornillos; }
+    }
 
     private void Start()
     {
-        cambioDeNivel = GetComponent<CambioDeNivel>();
         ActualizarContador();
     }
 
@@ -23,11 +26,6 @@ public class RecolectorTornillos : MonoBehaviour
             tornillos++;
             ActualizarContador();
             Destroy(other.gameObject);
-
-            if (tornillos >= totalTornillos)
-            {
-                cambioDeNivel.IrAlNivel2();
-            }
         }
     }
 

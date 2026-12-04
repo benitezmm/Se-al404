@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -8,10 +9,13 @@ public class PlayerController : MonoBehaviour
     public float velocidadMovimiento = 5f;
 
     [Header("Salto")]
-    public float fuerzaSalto = 7f;
+    public float fuerzaSalto = 12f;
     public LayerMask sueloLayer;
     public Transform groundCheck;
     public float radioGroundCheck = 0.2f;
+
+    [Header("Gravedad")]
+    public float multiplicadorCaida = 2.5f;
 
     [Header("Ataque")]
     public float duracionAtaque = 0.4f;
@@ -55,11 +59,28 @@ public class PlayerController : MonoBehaviour
         ActualizarAnimator();
     }
 
+    void FixedUpdate()
+    {
+        // Aumentar la gravedad cuando Herny está cayendo
+        if (rb.linearVelocity.y < 0f)
+        {
+            rb.linearVelocity += Vector2.up
+                * Physics2D.gravity.y
+                * (multiplicadorCaida - 1f)
+                * rb.gravityScale
+                * Time.fixedDeltaTime;
+        }
+    }
+
     void ComprobarSuelo()
     {
         if (groundCheck != null)
         {
-            enSuelo = Physics2D.OverlapCircle(groundCheck.position, radioGroundCheck, sueloLayer);
+            enSuelo = Physics2D.OverlapCircle(
+                groundCheck.position,
+                radioGroundCheck,
+                sueloLayer
+            );
         }
     }
 
@@ -67,11 +88,13 @@ public class PlayerController : MonoBehaviour
     {
         float horizontal = Input.GetAxisRaw("Horizontal");
 
-        // Mover en X
-        rb.linearVelocity = new Vector2(horizontal * velocidadMovimiento, rb.linearVelocity.y);
+        rb.linearVelocity = new Vector2(
+            horizontal * velocidadMovimiento,
+            rb.linearVelocity.y
+        );
+
         velocidadActual = Mathf.Abs(horizontal);
 
-        // Voltear el sprite según la dirección (NO rotar)
         if (horizontal > 0 && !mirandoDerecha)
         {
             Voltear();
@@ -85,6 +108,7 @@ public class PlayerController : MonoBehaviour
     void Voltear()
     {
         mirandoDerecha = !mirandoDerecha;
+
         Vector3 escala = transform.localScale;
         escala.x *= -1;
         transform.localScale = escala;
@@ -94,8 +118,16 @@ public class PlayerController : MonoBehaviour
     {
         if (Input.GetButtonDown("Jump") && enSuelo)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
-            rb.AddForce(Vector2.up * fuerzaSalto, ForceMode2D.Impulse);
+            rb.linearVelocity = new Vector2(
+                rb.linearVelocity.x,
+                0f
+            );
+
+            rb.AddForce(
+                Vector2.up * fuerzaSalto,
+                ForceMode2D.Impulse
+            );
+
             animator.SetTrigger(PARAM_SALTAR);
         }
     }
@@ -106,13 +138,19 @@ public class PlayerController : MonoBehaviour
         {
             atacando = true;
             tiempoAtaque = duracionAtaque;
+
             animator.SetTrigger(PARAM_ATACAR);
-            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
         }
 
         if (atacando)
         {
             tiempoAtaque -= Time.deltaTime;
+
             if (tiempoAtaque <= 0f)
             {
                 atacando = false;
@@ -131,7 +169,11 @@ public class PlayerController : MonoBehaviour
         if (groundCheck != null)
         {
             Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(groundCheck.position, radioGroundCheck);
+
+            Gizmos.DrawWireSphere(
+                groundCheck.position,
+                radioGroundCheck
+            );
         }
     }
 }
